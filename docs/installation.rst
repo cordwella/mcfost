@@ -171,6 +171,10 @@ https://github.com/cpinte/mcfost
 
      $ make gfortran=yes
 
+   The mcfost binary will be generated in the src/ directory and must be added to your path to be used. This line can be run in the terminal or added to your ``~/.bashrc`` so that mcfost is always accessible::
+
+     $ export PATH="/path/to/mcfost/src:$PATH"
+
 7. If you plan to use ``mcfost+phantom`` to perform live radiation hydrodynamics calculations, you can compile the mcfost library with::
 
      $ make libmcfost.a
